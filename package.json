@@ -1,0 +1,21 @@
+{
+  "name": "video-generator",
+  "private": "true",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "test:dsl": "npm --workspace=@ai-video/core run test:dsl",
+    "build": "npm --workspaces --if-present run build"
+  },
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "keywords": [],
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
